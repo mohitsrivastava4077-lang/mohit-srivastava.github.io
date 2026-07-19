@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Specialist | Mohit Srivastava</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-blue: #38bdf8;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border: #334155;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        nav {
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.5rem;
+            letter-spacing: -1px;
+            color: var(--accent-blue);
+        }
+
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #fff, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--text-secondary);
+            font-size: 1.25rem;
+            line-height: 1.6;
+        }
+
+        .main-container {
+            max-width: 1000px;
+            margin: 0 auto 100px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 2rem;
+            border-radius: 16px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-blue);
+        }
+
+        .card i {
+            font-size: 2rem;
+            color: var(--accent-blue);
+            margin-bottom: 1.5rem;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .btn {
+            background: var(--accent-blue);
+            color: #000;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        .footer {
+            margin-top: auto;
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-blue);
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">DOC SPECIALIST</div>
+        <div>
+            <a href="#" style="color: white; text-decoration: none; margin-left: 20px;">Support</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="status-badge">Portfolio & Documentation Engine</div>
+        <h1>Mohit Srivastava</h1>
+        <p>Expert Operations Management and Technical Documentation for enterprise-scale environments at American Express.</p>
+    </div>
+
+    <div class="main-container">
+        <div class="card">
+            <i class="fa-solid fa-file-shield"></i>
+            <h3>Documentation Work</h3>
+            <p>Comprehensive SOPs, process optimization blueprints, and operational guidelines tailored for Amex Gurgaon.</p>
+            <a href="#" class="btn">View Docs</a>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Software Strategy</h3>
+            <p>Building functional logic and automated workflows to reduce manual overhead in operations.</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-id-card"></i>
+            <h3>Contact Info</h3>
+            <p><strong>Location:</strong> Gurgaon, India</p>
+            <p><strong>Company:</strong> American Express</p>
+            <p><strong>Role:</strong> Operations Manager</p>
+            <a href="mailto:mohit@example.com" class="btn" style="background: transparent; color: var(--accent-blue); border: 1px solid var(--accent-blue);">Message Me</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        &copy; 2026 Mohit Srivastava | Doc Specialist Edition
+    </footer>
+
+</body>
+</html>
